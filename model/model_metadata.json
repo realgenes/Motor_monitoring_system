@@ -1,0 +1,22 @@
+{
+    "model_type": "Random Forest",
+    "accuracy": 0.98989898989899,
+    "features": [
+        "Current",
+        "Voltage",
+        "Temperature",
+        "Speed"
+    ],
+    "fault_types": [
+        "Critical_Overload",
+        "Mechanical_Fault",
+        "Normal",
+        "Overcurrent",
+        "Overheating",
+        "Overvoltage",
+        "Short_Circuit",
+        "Undervoltage"
+    ],
+    "training_samples": 592,
+    "testing_samples": 198
+}
